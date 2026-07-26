@@ -71,7 +71,7 @@ class ButterbotController:
         else:
             print(f"[Controller] Unknown command: {command}")
 
-    async def monitor_heartbeat(self):
+    async def monitor_heartbeat(self): # might be worth creating a UDP packet from the send_keys.py script that sends at reg intervals to act as a reliable heartbeat
         """Continuous background task that stops the robot if connection drops."""
         print("[Safety] Heartbeat monitor started...")
         while self.state.is_active:
